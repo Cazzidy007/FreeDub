@@ -1,6 +1,6 @@
 @echo off
 setlocal
-title FreeDub: music remover
+title FreeDub by Cazzidy007: music remover
 cd /d "%~dp0"
 if not exist ".venv\Scripts\python.exe" (
   echo Run Install.bat first.

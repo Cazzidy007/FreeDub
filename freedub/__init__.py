@@ -1,4 +1,4 @@
-"""FreeDub: translate and dub videos for free. Speech to text, translation, a new voice,
+"""FreeDub by Cazzidy007: translate and dub videos for free. Speech to text, translation, a new voice,
 subtitles, and the finished video, with free providers by default and your own API keys
 for anything better."""
 __version__ = "1.0.0"

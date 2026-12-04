@@ -1,8 +1,10 @@
-# FreeDub
+# FreeDub by Cazzidy007
 
 **Translate and dub videos for free on your PC.** Drop in a video in any language and get it back with a new voice, subtitles, and the background music kept.
 
 ![FreeDub](docs/screenshot.png)
+
+**📖 New here? Read the [full step-by-step tutorial](TUTORIAL.md).**
 
 It's the same setup I use for my channel, cleaned up so anyone can use it. Free and open source. Only have a phone? Use **[FreeDub-Phone](https://github.com/Cazzidy007/FreeDub-Phone)** instead.
 
@@ -100,4 +102,4 @@ Built on [faster-whisper](https://github.com/SYSTRAN/faster-whisper), [edge-tts]
 
 ## License
 
-MIT. Free to use, change and share. Made by **Cazzidy007**.
+MIT. Free to use, change and share. **FreeDub by Cazzidy007.**

@@ -1,10 +1,10 @@
 @echo off
 setlocal EnableExtensions
-title FreeDub setup
+title FreeDub by Cazzidy007: setup
 cd /d "%~dp0"
 echo.
 echo  ==========================================
-echo    FreeDub setup  (one time, about 5 min)
+echo    FreeDub by Cazzidy007: setup (about 5 min)
 echo  ==========================================
 echo.
 

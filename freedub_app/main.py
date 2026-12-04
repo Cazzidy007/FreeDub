@@ -41,7 +41,7 @@ class App(Base):
         super().__init__()
         self.s = store.load()
         ctk.set_appearance_mode(self.s.get("appearance", "dark"))
-        self.title(f"FreeDub {__version__}")
+        self.title(f"FreeDub by Cazzidy007  ·  v{__version__}")
         self.geometry("1280x820")
         self.minsize(1100, 700)
         self.configure(fg_color=T.BG)
@@ -90,8 +90,10 @@ class App(Base):
         except Exception:                          # noqa: BLE001
             ctk.CTkLabel(logo, text="● ", font=T.font(26, "bold"), text_color=T.ACCENT).pack(side="left")
         ctk.CTkLabel(logo, text="FreeDub", font=T.font(26, "bold"), text_color=T.TEXT).pack(side="left")
-        ctk.CTkLabel(logo, text="   translate and dub videos, free", font=T.font(14), text_color=T.MUTED).pack(
-            side="left", pady=(6, 0))
+        ctk.CTkLabel(logo, text=" by Cazzidy007", font=T.font(15, "bold"), text_color=T.ACCENT).pack(
+            side="left", pady=(7, 0))
+        ctk.CTkLabel(logo, text="    translate and dub videos, free", font=T.font(14), text_color=T.MUTED).pack(
+            side="left", pady=(7, 0))
         right = ctk.CTkFrame(h, fg_color="transparent")
         right.grid(row=0, column=2, sticky="e")
         self.mode = ctk.CTkSwitch(right, text="Dark", font=T.font(12), text_color=T.MUTED, progress_color=T.ACCENT,
@@ -99,7 +101,7 @@ class App(Base):
         if self.s.get("appearance", "dark") == "dark":
             self.mode.select()
         self.mode.pack(side="left", padx=10)
-        for text, cmd in (("🔑  Services & keys", self.open_services), ("❓  Help", lambda: webbrowser.open(REPO_URL))):
+        for text, cmd in (("🔑  Services & keys", self.open_services), ("❓  Help", lambda: webbrowser.open(REPO_URL + "/blob/main/TUTORIAL.md"))):
             ctk.CTkButton(right, text=text, height=34, fg_color=T.CHIP, hover_color=T.CHIP_HOVER, text_color=T.TEXT,
                           font=T.font(13), command=cmd).pack(side="left", padx=4)
 
