@@ -16,7 +16,7 @@ from . import theme as T
 from .cards import VideoCard, open_path
 from .panel import SettingsPanel
 from .review import ReviewWindow
-from .services import ASR, TRANSLATORS, ServicesWindow, label_of
+from .services import ASR, TRANSLATORS, ServicesWindow, label_of, model_text
 from freedub import __version__, dub, tts, voices
 from freedub.languages import LANGS
 from freedub.util import CJK, Fatal, find_ffmpeg, parse_srt
@@ -222,7 +222,10 @@ class App(Base):
     def refresh_service_summary(self):
         a, t = self.s["asr"], self.s["translator"]
         free = a["provider"] == "whisper" and t["provider"] == "google"
-        txt = (f"Speech to text: {label_of(ASR, a['provider'])}\nTranslation: {label_of(TRANSLATORS, t['provider'])}")
+        def line(name, table, kind, c):
+            m = model_text(kind, c["provider"], c.get("model"))
+            return f"{name}: {label_of(table, c['provider'])}" + (f"  ·  {m}" if m else "")
+        txt = line("Speech to text", ASR, "asr", a) + "\n" + line("Translation", TRANSLATORS, "translator", t)
         if free:
             txt += "\nTip: a free Groq key and a free Gemini key make it faster and more natural."
         self.panel.services.configure(text=txt)

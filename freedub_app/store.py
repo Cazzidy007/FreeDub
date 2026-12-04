@@ -13,7 +13,7 @@ DEFAULTS = {
     "logo_path": "", "logo_position": "top right", "logo_size": 0.12,
     "clean": False, "glossary": "", "review": False,
     "out_dir": "", "parallel": 2, "appearance": "dark",
-    "asr": {"provider": "whisper", "key": "", "model": "small", "base_url": ""},
+    "asr": {"provider": "whisper", "key": "", "model": "", "base_url": ""},
     "translator": {"provider": "google", "key": "", "model": "", "base_url": ""},
     "voice_keys": {"google": "", "elevenlabs": "", "openai": "", "custom": ""},
     "voice_model": {"elevenlabs": "", "openai": "", "custom": ""},

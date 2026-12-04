@@ -108,6 +108,19 @@ The settings panel now shows **Speech to text: Groq** and **Translation: Gemini*
 
 > **Recording a tutorial yourself?** Never click **Show** on a key while recording.
 
+### Pick a model (optional)
+Each service has a **Model** box under the key. **Automatic** or the first choice is the best free option, so most people never touch it. The line under the box says what each model is good at.
+
+| Service | Models worth knowing |
+|---|---|
+| Whisper on this PC | **Automatic** picks large-v3-turbo with an NVIDIA card and small without. On a weak PC choose **base** or **small**. |
+| Groq speech to text | **whisper-large-v3** is the most accurate. **whisper-large-v3-turbo** is faster. Both free. |
+| Gemini | **Automatic** uses the newest free Flash and switches to Flash-Lite if Google retires a model or your daily limit runs out. |
+| Groq translation | **llama-3.3-70b-versatile** is a good all-rounder. **moonshotai/kimi-k2-instruct-0905** and **qwen/qwen3-32b** are strong with Chinese. All free. |
+| OpenRouter | Models ending in **:free** cost nothing. **deepseek/deepseek-v4-flash:free** is great with Chinese. |
+
+Companies rename and retire models often. If a model stops working, click **↻ Load list from my key**: FreeDub asks the service for its current models and fills the list. You can also type any model name yourself.
+
 ## 7. Every setting explained
 
 ### What to make
@@ -233,6 +246,7 @@ For a video called `story.mp4` dubbed into English, the **FreeDub output** folde
 | "ffmpeg wasn't found" | Run **Install.bat** again. |
 | Install.bat says Python couldn't be installed | Install Python from **python.org/downloads** (tick **Add python.exe to PATH**), then run Install.bat again. |
 | The first dub takes ages to start | Free Whisper is downloading its model once. Or use a free Groq key. |
+| "model not found" or "decommissioned" | The company retired that model. **Services & keys** → **↻ Load list from my key** → pick a current one, or choose **Automatic**. |
 | "Check Services & keys" | The key is wrong or has a typo, or that service isn't turned on in your account (for Google voices, the Text-to-Speech API must be enabled). |
 | Family-friendly does nothing | It needs an AI translator. Pick **Gemini** in Services & keys. |
 | The voice is too fast or slow | Move the voice **speed** slider, or change **Video speed**. |
