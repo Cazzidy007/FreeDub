@@ -1,0 +1,6 @@
+customtkinter==5.2.2
+pillow
+tkinterdnd2
+requests
+edge-tts>=7.0.0
+faster-whisper>=1.1.0

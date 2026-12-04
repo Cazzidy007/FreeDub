@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+ffmpeg/
+ffmpeg.zip
+ffmpeg_tmp/
+*_work/
+FreeDub output/
+freedub_settings.json
+*.mp4
+*.mkv
+*.mov
+*.wav
+*.mp3
+.env
